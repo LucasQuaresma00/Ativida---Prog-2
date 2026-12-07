@@ -16,4 +16,4 @@ Para executar a demonstração com os testes conforme descrito no relatório, ut
 
 ```bash
 ./demo.sh
-```\
+```
